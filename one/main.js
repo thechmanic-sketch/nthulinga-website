@@ -78,7 +78,7 @@ if (calm) {
 } else {
   const far = gsap.utils.random(0, 1, .01, true), tl = gsap.timeline({ scrollTrigger: { trigger: '.build', start: 'top top', end: '+=320%', pin: true, scrub: .6 } });
   gsap.set(lis.slice(1), { autoAlpha: 0, y: 60 });
-  const all = [...D.parts, ...D.doors], R = small ? 200 : 360;
+  const all = [...D.parts, ...D.doors], R = small ? 190 : 290;
   // Boards start as a loose cloud, line up as a cut stack, then slot home.
   all.forEach((p, i) => {
     const a = i / all.length * 6.28;

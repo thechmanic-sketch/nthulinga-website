@@ -50,3 +50,4 @@ footer nav{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem}footer a{display:inline-
 .i-work figure[hidden]{display:none}
 @media(max-width:1000px){.top nav a:not(.call){display:none!important}}
 @media(max-width:420px){.top .call{font-size:.92rem}}
+@media(max-width:1000px){footer{padding-right:6rem!important}}
