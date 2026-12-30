@@ -62,3 +62,4 @@ figcaption a{text-decoration:none}figcaption a:hover{text-decoration:underline}b
 body{--wa:#8a623f}
 .top .call{white-space:nowrap}.hero .say{padding-bottom:4.2rem}.hero .ctl{bottom:3.6rem}
 @media(max-width:820px){.top nav{gap:.7rem}.hero .say{padding-bottom:4.4rem}.hero .ctl{bottom:auto}}
+@media(max-width:820px){.top nav{flex:1;justify-content:flex-end}}

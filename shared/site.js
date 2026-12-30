@@ -11,7 +11,7 @@ const waLink = text => `https://wa.me/${CLIENT.whatsapp}?text=${encodeURICompone
 
 if (CLIENT.draft) {
   const here = location.pathname.match(/\/(one|two|three|four)\//)?.[1];
-  document.body.insertAdjacentHTML('afterbegin', `<div class="draft"><span>Draft website. Not live yet.</span><nav aria-label="Choose a design">${
+  document.body.insertAdjacentHTML('afterbegin', `<div class="draft"><span>Draft for approval</span><nav aria-label="Choose a design">${
     ['one', 'two', 'three', 'four'].map((d, i) => `<a href="../${d}/${location.pathname.split('/').pop() || 'index.html'}"${d === here ? ' aria-current="page"' : ''}>Design ${i + 1}</a>`).join('')}</nav></div>`);
 }
 

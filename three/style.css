@@ -60,3 +60,4 @@ body{--mb:#3d5561;--mc:circle(0 at 90% 5%)}.menu a{font-family:"Bowlby One",sans
 body{--wa:#97503a}
 .i-hero .sign,.sign{background:#4a3a30}.menu{--mb:#3d5561}
 .top .call{white-space:nowrap}@media(max-width:600px){.top{gap:.4rem;padding:.4rem .8rem}.top nav{gap:.7rem}.brand{gap:.4rem}.brand img{width:36px;height:auto}.brand span{font-size:1rem}.top .call{padding:.5rem .7rem!important;font-size:.9rem}}
+@media(max-width:600px){.hello .sign::before{left:4%}.hello .sign::after{right:4%}.hello .ny{font-size:1.35rem}}
